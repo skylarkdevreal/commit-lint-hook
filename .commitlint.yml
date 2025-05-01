@@ -1,0 +1,2 @@
+mode: conventional
+# regex: ^JIRA-\d+: .+$
