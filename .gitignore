@@ -1,12 +1,14 @@
-AGENTS.md
+.vscode/
 __pycache__/
+.dist/
 *.pyc
+*.log
+AGENTS.md
+# local overrides
+.DS_Store
+.idea/
 .venv/
 .env
-.DS_Store
-.vscode/
-.idea/
-build/
 coverage/
-*.log
-.dist/
+build/
+# local overrides
