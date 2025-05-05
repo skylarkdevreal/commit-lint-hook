@@ -7,3 +7,5 @@ A lightweight, configurable Git commit-msg hook that lints commit messages local
 - Opt-in bypass with `--no-verify`
 - Config via `.commitlint.yml` or package.json `commitlintHook`
 
+\n## Why
+Keeps history tidy without a heavy toolchain.
