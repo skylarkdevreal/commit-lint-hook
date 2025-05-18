@@ -9,3 +9,4 @@ A lightweight, configurable Git commit-msg hook that lints commit messages local
 
 \n## Why
 Keeps history tidy without a heavy toolchain.
+\n## Modes\n- conventional (default)\n- relaxed\n- custom regex via .commitlint.yml
