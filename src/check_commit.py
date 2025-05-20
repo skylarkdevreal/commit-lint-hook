@@ -50,7 +50,7 @@ def main():
     cfg = load_config()
     ok = validator(cfg)(subject)
     if not ok:
-        print("Commit message failed lint.")
+        print("Commit message did not pass checks.")
         print("Subject:", subject)
         mode = cfg.get("mode", MODE_DEFAULT)
         print("Mode:", mode)
